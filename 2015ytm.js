@@ -301,10 +301,10 @@ metaColorElm.content = "#000000";
 }
 }
 
-APIbaseURL = "https://pipedapi.kavin.rocks";
-APIbaseURLWatch = "https://pipedapi.kavin.rocks";
-APIbaseURLNew = "https://pipedapi.kavin.rocks";
-APIbaseURLPiped = "pipedapi.kavin.rocks";
+APIbaseURL = "https://yewtu.be/api/v1";
+APIbaseURLWatch = "https://yewtu.be/watch?v=";
+APIbaseURLNew = "https://yewtu.be/api/v1";
+APIbaseURLPiped = "https://yewtu.be/api/v1";
 
 playerVideoId = "e";
 playerEmbedURL = "pipedapi.kavin.rocks";
@@ -2528,3 +2528,4 @@ window.addEventListener('hashchange', function (event) {
     }
     }
 });
+
